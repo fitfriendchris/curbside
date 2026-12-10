@@ -1,0 +1,1 @@
+{"name":"CurbSide","short_name":"CurbSide","description":"Trash service on autopilot — scan your bin tag, pay in one tap, and never get a mailed sticker again.","start_url":"./index.html","display":"standalone","background_color":"#07100c","theme_color":"#07100c","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml"}]}
